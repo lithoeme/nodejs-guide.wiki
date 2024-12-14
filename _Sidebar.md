@@ -1,4 +1,4 @@
-- [Home](Home)
-- [Getting Started](Getting-Started)
-- [Features](Features)
-- [FAQ](FAQ)
+[Home](Home)
+[Getting Started](Getting-Started)
+[Features](Features)
+[FAQ](FAQ)
